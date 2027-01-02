@@ -10,20 +10,24 @@ Mark the blocks that matter instead of a point in the air. A waypoint can be one
 ## Waypoints
 
 - **H** makes a waypoint of the block you look at. Hold and sweep to add more blocks; press it on a waypoint's block to take that block out again.
-- **J** opens the list, with search, folders, colours, item icons, hide, delete and undo. A button in each row opens the world map at that waypoint.
+- **J** opens the list, with search, sorting, folders, colours, item icons, delete and undo, also for several at once. A button in each row opens the world map at that waypoint.
+- Show a waypoint or a folder everywhere, on the map only, or not at all. **N** hides the one you look at.
+- Choose a target, and an arrow at the edge of the screen leads to it until you arrive.
 - **Share** sends a waypoint's name and coordinates to chat, after a confirming click. Players with the mod can take it over from there with a button.
 - After you respawn, a waypoint marks where you died. The last five are kept.
 - Outlines, labels, size and range are in the settings, and one key (yours to choose) hides everything.
 
 ## Maps
 
-- **M** opens the world map. It records the terrain around you and keeps it per world or server. Drag to move, wheel to zoom, right click for a new waypoint, click a waypoint to edit it.
+- **M** opens the world map. It records the terrain around you and keeps it per world or server address. Drag to move, wheel to zoom, right click for a new waypoint, click a waypoint to edit it.
 - The corner map is off at first; a button on the world map turns it on. Corner, size, zoom, shape and turning are in the settings.
 - Other players on the maps: **off at first**. When you turn it on, it shows only what the server already sends your game: players near you, and those on its locator bar.
 - The Nether is mapped in layers 16 blocks high. On servers this is **off at first**: the layers also show caves you have not been in, so check the server's rules before you turn it on. The world map shows your other dimensions too.
 - Caves: **off at first**. When you turn them on, the map shows the layer you are in while you are under the ground. That includes caves you have not been in, so check the server's rules first.
 - Click a player on the world map to set a waypoint there or to follow them.
-- Save the map as a PNG: what you see, or all of it.
+- Search the map by name or coordinates, and measure a way.
+- Save the map as a PNG: what you see, or all of it. See what each map takes, and delete those you don't need.
+- On servers: separate maps for the worlds behind one address (you switch yourself), and one map for two addresses of the same server when you link them.
 
 ## Good to know
 
@@ -42,6 +46,14 @@ icon = "icons/block_waypoints.png"
 categories = ["utility"]
 tags = ["waypoints", "map", "minimap", "worldmap", "death", "client-side"]
 screenshots = ["screenshots/block_waypoints/world.png", "screenshots/block_waypoints/map.png", "screenshots/block_waypoints/list.png"]
+
+[[versions]]
+version = "0.6.0"
+published = "2027-01-02"
+game = "26.4.1"
+file = "block_waypoints-0.6.0.hmod"
+sha256 = "dd128f3ead1db5f867a5aab1ddbbfa09c0f36e25d9bcb220684d7a88fd916fa1"
+changelog = "Hide waypoints or show them on the map only, a target with an arrow to it, sorting, changing several at once, map search, measuring, map storage, separate worlds behind one server address, and linking two addresses of the same server. Your waypoints and maps stay."
 
 [[versions]]
 version = "0.5.1"
